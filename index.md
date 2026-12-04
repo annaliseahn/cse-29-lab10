@@ -1,6 +1,6 @@
 # Hello! I love salmon sushi.
 Salmon is *the best* type of fish. It is **soooooooo** amazing.
-Salmon is:
+Salmon sushi is:
 * Orange
 * Fatty
 * Rich
@@ -8,9 +8,11 @@ Salmon is:
 * Beautiful
 
 ---
-A picture of salmon: [Link][1]
+A picture of salmon:
+![Image][1]
+
+[Link to salmon picture][2]
 > "Salmon sushi is a gift from heaven."
-> - Annalise Ahn
 
 ```
 best_fish = "salmon";
@@ -18,3 +20,4 @@ print(best_fish);
 ```
 
 [1]: https://www.foodireland.com/recipeimages/Smoked%20Salmon%20Sushi.webp
+[2]: https://www.foodireland.com/recipeimages/Smoked%20Salmon%20Sushi.webp
